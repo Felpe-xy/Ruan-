@@ -1,0 +1,52 @@
+<div class="app">
+
+  <div class="topo">
+    <h1>Sistema de Controle de Frota</h1>
+    <p>Registro de percurso diário</p>
+  </div>
+
+  <!-- ABA 1 -->
+  <div class="aba ativa" id="aba1">
+    <h2>Cadastro inicial</h2>
+
+    <p class="descricao">
+      Preencha os dados abaixo para iniciar o registro do veículo e do motorista responsável.
+    </p>
+
+    <label>🚗 Veículo</label>
+    <input id="veiculo" placeholder="Nome do veículo">
+
+    <label>👤 Motorista</label>
+    <input id="motorista" placeholder="Nome do motorista">
+
+    <button onclick="avancar()">Iniciar registro</button>
+  </div>
+
+  <!-- ABA 2 -->
+  <div class="aba" id="aba2">
+    <h2>Quilometragem</h2>
+
+    <p class="descricao">
+      Informe a quilometragem inicial e final do percurso realizado.
+    </p>
+
+    <label>📍 KM inicial</label>
+    <input type="number" id="kmInicial" placeholder="Quilometragem inicial">
+
+    <label>🏁 KM final</label>
+    <input type="number" id="kmFinal" placeholder="Quilometragem final">
+
+    <button onclick="finalizar()">Finalizar percurso</button>
+  </div>
+
+  <!-- ABA 3 -->
+  <div class="aba" id="aba3">
+    <h2 class="resultado" id="resultado"></h2>
+
+    <div class="info" id="info"></div>
+
+    <button onclick="window.print()">Imprimir</button>
+    <button class="secundario" onclick="reiniciar()">Deseja fazer novamente</button>
+  </div>
+
+</div>
